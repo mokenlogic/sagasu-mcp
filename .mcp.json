@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sagasu": {
+      "command": "npx",
+      "args": ["-y", "@mokenlogic/sagasu-mcp"],
+      "env": { "SAGASU_API_KEY": "${SAGASU_API_KEY}" }
+    }
+  }
+}

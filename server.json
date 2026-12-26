@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mokenlogic/sagasu-mcp",
+  "title": "Sagasu",
+  "description": "Ask custom questions about website visitors and get a real-time probability for each one.",
+  "websiteUrl": "https://sagasu.ai",
+  "repository": { "url": "https://github.com/mokenlogic/sagasu-mcp", "source": "github" },
+  "version": "0.2.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mokenlogic/sagasu-mcp",
+      "version": "0.2.2",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "SAGASU_API_KEY",
+          "description": "Sagasu API key (sg_live_...). Create one for free at https://console.sagasu.ai",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 MCP server for [Sagasu](https://sagasu.ai/?utm_source=github&utm_medium=readme&utm_campaign=sagasu_mcp&utm_content=top_link). Ask your own questions about what a website visitor will do next, in English, Japanese or Chinese, and get a probability for each one while the visit is still in progress.
 
+[![mokenlogic/sagasu-mcp MCP server](https://glama.ai/mcp/servers/mokenlogic/sagasu-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mokenlogic/sagasu-mcp)
+
 - npm: [`@mokenlogic/sagasu-mcp`](https://www.npmjs.com/package/@mokenlogic/sagasu-mcp)
 - Transport: stdio
 - Needs: Node 18+, a Sagasu API key
